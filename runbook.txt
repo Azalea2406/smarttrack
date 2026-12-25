@@ -1,0 +1,7 @@
+STUCK PAID ORDER (no shipment): Check the fulfilment job, re-queue the order. ETA: ships within 2 business days.
+DUPLICATE ORDER: Confirm with payments that both were charged, then cancel and refund one. ETA: refund in 5-7 business days.
+DELIVERED MISMATCH: Verify proof of delivery with carrier before changing any status. ETA: update within 1 business day.
+ERR_CUSTOMS_HOLD: Check commercial invoice and HS codes, send missing documents to broker. ETA: 3-5 business days.
+ERR_BAD_ADDRESS: Confirm address with customer, request carrier correction. ETA: 2-4 business days after confirmation.
+ERR_PICKUP_MISSED: Rebook carrier pickup. ETA: pickup within 1 business day.
+CANCELLED STILL SHIPPING: Request carrier intercept; refund per policy. ETA: update within 2 business days.
